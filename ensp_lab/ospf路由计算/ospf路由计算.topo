@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="2CB527E2-5B90-4c42-86E3-4AB40A986418" name="AR4" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-FD-69-D4" com_port="2003" bootmode="0" cx="773.000000" cy="173.000000" edit_left="799" edit_top="148">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="3BD851DA-44A4-4b7e-90A9-EC989E3747AF" name="AR5" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-44-4E-DB" com_port="2004" bootmode="0" cx="773.000000" cy="373.000000" edit_left="804" edit_top="428">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="DA2860EB-4284-4301-9070-AA44CF01A746" name="LSW1" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-59-53-23" com_port="2005" bootmode="0" cx="673.000000" cy="273.000000" edit_left="700" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="08638EF6-B46F-4dc3-AD92-0C19D3898836" name="AR2" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-61-4B-6E" com_port="2001" bootmode="0" cx="273.000000" cy="273.000000" edit_left="300" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+                <interface sztype="Serial" interfacename="Serial" count="2" />
+            </slot>
+            <slot isMainBoard="0" id="0" type="521" />
+        </dev>
+        <dev id="FCCFF24D-19EB-45c6-AA60-8D1354EA54A9" name="AR3" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-52-0D-11" com_port="2002" bootmode="0" cx="473.000000" cy="273.000000" edit_left="500" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="CE8300B0-B45A-4747-9BDA-ADEF2B55385E" name="AR1" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-37-09-7D" com_port="2000" bootmode="0" cx="73.000000" cy="273.000000" edit_left="100" edit_top="327">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+                <interface sztype="Serial" interfacename="Serial" count="2" />
+            </slot>
+            <slot isMainBoard="0" id="0" type="521" />
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="CE8300B0-B45A-4747-9BDA-ADEF2B55385E" destDeviceID="08638EF6-B46F-4dc3-AD92-0C19D3898836">
+            <interfacePair lineName="Serial" srcIndex="3" srcBoundRectIsMoved="1" srcBoundRect_X="143.183762" srcBoundRect_Y="300.000000" srcOffset_X="-1.000000" srcOffset_Y="7.000000" tarIndex="3" tarBoundRectIsMoved="1" tarBoundRect_X="256.816223" tarBoundRect_Y="300.000000" tarOffset_X="-38.000000" tarOffset_Y="8.000000" />
+        </line>
+        <line srcDeviceID="08638EF6-B46F-4dc3-AD92-0C19D3898836" destDeviceID="FCCFF24D-19EB-45c6-AA60-8D1354EA54A9">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="343.183777" srcBoundRect_Y="300.000000" srcOffset_X="1.000000" srcOffset_Y="6.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="456.816223" tarBoundRect_Y="300.000000" tarOffset_X="-38.000000" tarOffset_Y="6.000000" />
+        </line>
+        <line srcDeviceID="FCCFF24D-19EB-45c6-AA60-8D1354EA54A9" destDeviceID="DA2860EB-4284-4301-9070-AA44CF01A746">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="543.183777" srcBoundRect_Y="300.000000" srcOffset_X="3.000000" srcOffset_Y="5.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="656.816223" tarBoundRect_Y="300.000000" tarOffset_X="-41.000000" tarOffset_Y="5.000000" />
+        </line>
+        <line srcDeviceID="DA2860EB-4284-4301-9070-AA44CF01A746" destDeviceID="2CB527E2-5B90-4c42-86E3-4AB40A986418">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="730.535522" srcBoundRect_Y="269.464478" srcOffset_X="1.000000" srcOffset_Y="4.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="769.464478" tarBoundRect_Y="230.535538" tarOffset_X="9.000000" tarOffset_Y="5.000000" />
+        </line>
+        <line srcDeviceID="DA2860EB-4284-4301-9070-AA44CF01A746" destDeviceID="3BD851DA-44A4-4b7e-90A9-EC989E3747AF">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="730.535522" srcBoundRect_Y="330.535522" srcOffset_X="9.000000" srcOffset_Y="-11.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="769.464478" tarBoundRect_Y="369.464478" tarOffset_X="8.000000" tarOffset_Y="-10.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips>
+        <txttip left="110" top="328" right="224" bottom="348" content="10.1.12.1/27" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="194" top="260" right="308" bottom="280" content="10.1.21.2/29" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="349" top="256" right="463" bottom="276" content="10.1.23.0/24" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="611" top="244" right="734" bottom="264" content="10.1.123.0/24" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="181" top="388" right="213" bottom="408" content="p2p" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="383" top="389" right="415" bottom="409" content="p2p" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+        <txttip left="646" top="387" right="732" bottom="407" content="broadcast" fontname="Consolas" fontstyle="0" editsize="120" txtcolor="-460036" txtbkcolor="-10262799" charset="1" />
+    </txttips>
+</topo>
